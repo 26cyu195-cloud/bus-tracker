@@ -1,0 +1,6 @@
+{
+  "name": "TransitLine",
+  "description": "Real-time city bus tracking website with live map locations, route polylines, stop ETAs, timetables, and driver GPS broadcasting.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
